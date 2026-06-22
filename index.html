@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zhao Xun · 赵勋</title>
+<meta name="description" content="Building reliable multi-agent / LLM systems for real-world data work.">
+<style>
+  :root{
+    --bg:#ffffff; --fg:#1a1a1a; --muted:#666; --line:#e6e6e6;
+    --chip:#f4f4f5; --chip-fg:#333; --accent:#2563eb; --code-bg:#f7f7f8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --line:#21262d;
+      --chip:#1c2128; --chip-fg:#c9d1d9; --accent:#58a6ff; --code-bg:#161b22;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:72px 24px 96px}
+  header{margin-bottom:8px}
+  h1{font-size:30px; margin:0 0 6px; letter-spacing:-.02em}
+  .tagline{color:var(--muted); margin:0 0 4px; font-size:15.5px}
+  hr{border:0; border-top:1px solid var(--line); margin:36px 0}
+  h2{font-size:13px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:0 0 16px; font-weight:600}
+  .item{margin:0 0 16px}
+  .item b{color:var(--fg)}
+  .item .zh{display:block; color:var(--muted); font-size:14.5px; margin-top:2px}
+  pre{
+    background:var(--code-bg); border:1px solid var(--line); border-radius:10px;
+    padding:18px 20px; overflow:auto; font-size:13.5px; line-height:1.8;
+    font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace; color:var(--chip-fg);
+  }
+  pre b{color:var(--fg)}
+  .chips{display:flex; flex-wrap:wrap; gap:8px}
+  .chip{
+    background:var(--chip); color:var(--chip-fg); border:1px solid var(--line);
+    border-radius:999px; padding:5px 13px; font-size:13px; white-space:nowrap;
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  footer{margin-top:40px; color:var(--muted); font-size:13.5px}
+  .links{display:flex; gap:18px; flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Zhao Xun · 赵勋 <span aria-hidden="true">👋</span></h1>
+    <p class="tagline">Building reliable multi-agent / LLM systems for real-world data work.</p>
+    <p class="tagline">为真实数据工作打造可靠的多智能体 / LLM 系统。</p>
+  </header>
+
+  <hr>
+
+  <section>
+    <h2>What I do · 我在做什么</h2>
+    <div class="item">
+      <b>Multi-agent &amp; LLM engineering</b> — orchestrating agents across multiple providers (Dify · GLM · DeepSeek), prompt/persona engineering, and a reusable skill library that compounds over time.
+      <span class="zh">多智能体与 LLM 工程 — 跨多 provider 编排智能体，prompt/人格工程，沉淀可复用、能复利的技能库。</span>
+    </div>
+    <div class="item">
+      <b>Data pipelines at scale</b> — Elasticsearch processing &amp; backfill, sharded parallelism, server deployment.
+      <span class="zh">规模化数据管线 — Elasticsearch 加工与回填、分片并行、服务器部署。</span>
+    </div>
+    <div class="item">
+      <b>Research on the side</b> — papers, patents, and rebuttals.
+      <span class="zh">科研副线 — 论文、专利与 rebuttal。</span>
+    </div>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>How I work · 我怎么做事</h2>
+<pre><b>verify → then conclude</b>     先验证后下结论（curl 试探 / dry-run / 离线数据复核）
+<b>safety first</b>               脱敏优先 · --no-upload 默认 · 归档再删
+<b>root-cause oriented</b>        多证据闭环，不止步于表象
+<b>recoverable &amp; traceable</b>    归档 + MANIFEST + session 别名，随时可回溯
+<b>review before change</b>       关键改动先出方案，确认后再落地</pre>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Tech I reach for · 常用技术</h2>
+    <div class="chips">
+      <span class="chip">Python</span>
+      <span class="chip">Elasticsearch</span>
+      <span class="chip">LLM Orchestration</span>
+      <span class="chip">Dify</span>
+      <span class="chip">GLM</span>
+      <span class="chip">DeepSeek</span>
+      <span class="chip">Linux</span>
+      <span class="chip">Shell</span>
+    </div>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Currently · 最近在忙</h2>
+    <div class="item">
+      Iterating on a personal AI assistant: identity/style/behavior tuning + long-term memory.
+      <span class="zh">打磨个人 AI 助手：身份/风格/行为调校 + 长期记忆。</span>
+    </div>
+    <div class="item">
+      Turning repeatable workflows into versioned, auditable skills.
+      <span class="zh">把可复用的工作流沉淀成可版本化、可审计的技能。</span>
+    </div>
+  </section>
+
+  <footer>
+    <div class="links">
+      <a href="https://github.com/Stooooooop">GitHub ↗</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
